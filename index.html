@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Srikanth | Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Professional developer portfolio for Srikanth, featuring full-stack projects, DSA practice, frontend work, and SQL database mini projects."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Srikanth portfolio home">
+        <span class="brand-mark">S</span>
+        <span>Srikanth</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#path">Learning Path</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-band">
+        <div class="hero-content">
+          <p class="eyebrow">Full-stack learner | DSA practitioner | Database enthusiast</p>
+          <h1>Building practical software with clean interfaces and reliable logic.</h1>
+          <p class="hero-copy">
+            I am developing a strong foundation in frontend engineering, backend APIs, SQL databases,
+            and problem solving through a focused set of portfolio projects.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button primary" href="#projects">View Projects</a>
+            <a class="button secondary" href="#contact">Get In Touch</a>
+          </div>
+          <div class="hero-stats" aria-label="Portfolio highlights">
+            <div>
+              <strong>5</strong>
+              <span>Major project areas</span>
+            </div>
+            <div>
+              <strong>DSA</strong>
+              <span>Problem solving focus</span>
+            </div>
+            <div>
+              <strong>SQL</strong>
+              <span>Database design practice</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Portfolio summary">
+          <div class="profile-card">
+            <div class="profile-photo" aria-hidden="true">
+              <span>S</span>
+            </div>
+            <div>
+              <h2>Srikanth</h2>
+              <p>Student Developer</p>
+            </div>
+          </div>
+          <div class="code-preview" aria-label="Developer focus preview">
+            <div class="window-bar">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <pre><code>const focus = {
+  frontend: ["HTML", "CSS", "JavaScript", "React"],
+  backend: ["Node.js", "Express", "REST APIs"],
+  database: ["SQL", "MySQL", "PostgreSQL"],
+  practice: ["DSA", "OOP", "Git"]
+};</code></pre>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section-wrap intro-grid" aria-label="Professional summary">
+        <div>
+          <p class="section-kicker">About</p>
+          <h2>Focused on fundamentals, production habits, and complete project delivery.</h2>
+        </div>
+        <p>
+          My portfolio is built around projects that strengthen real developer skills: planning features,
+          designing responsive pages, writing reusable code, connecting applications to databases, and
+          improving algorithmic thinking through consistent DSA practice.
+        </p>
+      </section>
+
+      <section class="section-wrap" id="projects">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Projects</p>
+            <h2>Major Portfolio Projects</h2>
+          </div>
+          <p>
+            Each project is selected to show a practical learning outcome and a clear technical direction.
+          </p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card featured">
+            <div class="project-visual portfolio-visual" aria-hidden="true">
+              <div class="visual-top"></div>
+              <div class="visual-body">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span>Full-stack</span>
+                <span>Portfolio</span>
+              </div>
+              <h3>Personal Portfolio Platform</h3>
+              <p>
+                A professional portfolio website to present skills, selected projects, learning progress,
+                and contact information with a polished responsive layout.
+              </p>
+              <ul>
+                <li>Frontend built with semantic HTML, CSS, and JavaScript or React.</li>
+                <li>Optional backend with Node.js, Express, Django, or Flask for dynamic content.</li>
+                <li>Database-ready structure for storing project details in MySQL, MongoDB, or PostgreSQL.</li>
+                <li>Deployment path suitable for Vercel, Netlify, Render, or Heroku.</li>
+              </ul>
+              <div class="tech-list">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Node.js</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-icon">01</div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span>CRUD</span>
+                <span>Admin</span>
+              </div>
+              <h3>Student Management System</h3>
+              <p>
+                A role-based academic management application for maintaining student records, attendance,
+                grades, departments, and search workflows.
+              </p>
+              <ul>
+                <li>Implements create, read, update, and delete operations.</li>
+                <li>Uses form validation and searchable student tables.</li>
+                <li>Connects frontend screens with database-backed records.</li>
+              </ul>
+              <div class="tech-list">
+                <span>React</span>
+                <span>Express</span>
+                <span>SQL</span>
+                <span>REST API</span>
+              </div>
+              <a
+                class="project-link"
+                href="https://github.com/MalamgiriSrikanth/student-management-system/tree/main/studentcourse/studentcourse"
+                aria-label="View Student Management System project on GitHub"
+              >
+                View Project
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-icon">02</div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span>Console/App</span>
+                <span>OOP</span>
+              </div>
+              <h3>Bank Management System</h3>
+              <p>
+                A banking operations project focused on account creation, deposits, withdrawals, balance
+                checks, transaction records, and secure input handling.
+              </p>
+              <ul>
+                <li>Practices object-oriented design with account and transaction models.</li>
+                <li>Handles validation for balances, account numbers, and user actions.</li>
+                <li>Can evolve into a database-connected admin dashboard.</li>
+              </ul>
+              <div class="tech-list">
+                <span>Java</span>
+                <span>OOP</span>
+                <span>File Handling</span>
+                <span>SQL</span>
+              </div>
+              <a
+                class="project-link"
+                href="https://github.com/MalamgiriSrikanth/Bank-management-system"
+                aria-label="View Bank Management System project on GitHub"
+              >
+                View Project
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-icon">03</div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span>UI</span>
+                <span>Responsive</span>
+              </div>
+              <h3>Responsive Frontend Projects</h3>
+              <p>
+                A collection of polished landing pages, dashboards, forms, and component-based interfaces
+                designed for desktop, tablet, and mobile screens.
+              </p>
+              <ul>
+                <li>Uses modern layout techniques with grid, flexbox, and responsive spacing.</li>
+                <li>Focuses on accessibility, readable typography, and consistent UI states.</li>
+                <li>Includes reusable sections such as navbars, cards, forms, and dashboards.</li>
+              </ul>
+              <div class="tech-list">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>React</span>
+              </div>
+              <a
+                class="project-link"
+                href="https://github.com/MalamgiriSrikanth/Responsive-Pages"
+                aria-label="View Responsive Frontend Projects on GitHub"
+              >
+                View Project
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-icon">04</div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span>Database</span>
+                <span>Queries</span>
+              </div>
+              <h3>SQL Database Mini Projects</h3>
+              <p>
+                A set of database exercises covering schema design, joins, constraints, aggregate queries,
+                stored data relationships, and reporting views.
+              </p>
+              <ul>
+                <li>Designs normalized tables for real-world mini domains.</li>
+                <li>Practices joins, grouping, filtering, sorting, and subqueries.</li>
+                <li>Documents entity relationships and sample query outputs.</li>
+              </ul>
+              <div class="tech-list">
+                <span>MySQL</span>
+                <span>PostgreSQL</span>
+                <span>ER Design</span>
+                <span>CRUD</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="skills-band" id="skills">
+        <div class="section-wrap skills-layout">
+          <div>
+            <p class="section-kicker">Skills</p>
+            <h2>Technical Skills</h2>
+            <p>
+              A balanced stack for building student-level full-stack projects while steadily improving
+              software engineering fundamentals.
+            </p>
+          </div>
+          <div class="skills-grid">
+            <div>
+              <h3>Frontend</h3>
+              <p>HTML, CSS, JavaScript, React, responsive design, accessibility basics</p>
+            </div>
+            <div>
+              <h3>Backend</h3>
+              <p>Node.js, Express.js, REST APIs, authentication concepts, validation</p>
+            </div>
+            <div>
+              <h3>Database</h3>
+              <p>SQL, MySQL, PostgreSQL, schema design, joins, CRUD operations</p>
+            </div>
+            <div>
+              <h3>Core CS</h3>
+              <p>DSA, OOP, file handling, debugging, Git, deployment basics</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-wrap timeline-section" id="path">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Roadmap</p>
+            <h2>Learning Path</h2>
+          </div>
+          <p>A practical sequence for turning academic knowledge into project-ready capability.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <span>01</span>
+            <h3>Strengthen fundamentals</h3>
+            <p>Practice DSA, OOP, clean functions, Git workflows, and debugging discipline.</p>
+          </div>
+          <div class="timeline-item">
+            <span>02</span>
+            <h3>Build complete interfaces</h3>
+            <p>Create responsive screens with reusable components, accessible forms, and clear layouts.</p>
+          </div>
+          <div class="timeline-item">
+            <span>03</span>
+            <h3>Connect backend and database</h3>
+            <p>Develop REST APIs, design SQL schemas, validate data, and implement CRUD workflows.</p>
+          </div>
+          <div class="timeline-item">
+            <span>04</span>
+            <h3>Deploy and document</h3>
+            <p>Publish projects online, write README files, add screenshots, and explain outcomes.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="contact-content">
+          <p class="section-kicker">Contact</p>
+          <h2>Let us build something useful and well organized.</h2>
+          <p>
+            I am open to internships, project collaboration, and opportunities to keep improving through
+            practical software development.
+          </p>
+          <div class="contact-actions">
+            <details class="email-details">
+              <summary class="button primary">Email Me</summary>
+              <p class="email-reveal">
+                Email: <a href="mailto:srikanthmsk10@gmail.com">srikanthmsk10@gmail.com</a>
+              </p>
+            </details>
+            <a
+              class="button secondary"
+              href="https://www.linkedin.com/in/srikanth-m-963a9b386/"
+            >
+              LinkedIn
+            </a>
+            <a class="button secondary" href="https://github.com/MalamgiriSrikanth">
+              GitHub
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Srikanth. Built with HTML, CSS, and JavaScript.</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
